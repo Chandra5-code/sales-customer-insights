@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Environment
+.env
+.env.*
+
+# Local dataset files
+data/raw/*.xls
+data/raw/*.xlsx
+data/processed/*.csv
+
+# Generated database
+sql/*.db
+
+# OS files
+.DS_Store
+Thumbs.db

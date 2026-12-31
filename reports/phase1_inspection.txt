@@ -1,0 +1,100 @@
+File: Sample - Superstore.xls
+Sheets: ['Orders', 'People', 'Returns']
+
+===== Orders =====
+Rows: 10194, Columns: 21
+
+Data types:
+Row ID                     int64
+Order ID                     str
+Order Date        datetime64[us]
+Ship Date         datetime64[us]
+Ship Mode                    str
+Customer ID                  str
+Customer Name                str
+Segment                      str
+Country/Region               str
+City                         str
+State/Province               str
+Postal Code                  str
+Region                       str
+Product ID                   str
+Category                     str
+Sub-Category                 str
+Product Name                 str
+Sales                    float64
+Quantity                   int64
+Discount                 float64
+Profit                   float64
+
+Missing values:
+Row ID            0
+Order ID          0
+Order Date        0
+Ship Date         0
+Ship Mode         0
+Customer ID       0
+Customer Name     0
+Segment           0
+Country/Region    0
+City              0
+State/Province    0
+Postal Code       0
+Region            0
+Product ID        0
+Category          0
+Sub-Category      0
+Product Name      0
+Sales             0
+Quantity          0
+Discount          0
+Profit            0
+
+Fully duplicated rows: 0
+
+===== People =====
+Rows: 4, Columns: 2
+
+Data types:
+Regional Manager    str
+Region              str
+
+Missing values:
+Regional Manager    0
+Region              0
+
+Fully duplicated rows: 0
+
+===== Returns =====
+Rows: 296, Columns: 2
+
+Data types:
+Order ID    str
+Returned    str
+
+Missing values:
+Order ID    0
+Returned    0
+
+Fully duplicated rows: 0
+
+===== Checks before joining =====
+Duplicate rows ignoring Row ID: 2
+Unique orders: 5111
+Unique customers: 804
+Order dates: 2022-01-03 00:00:00 to 2025-12-30 00:00:00
+Repeated Order IDs in Returns: 0
+Returned IDs not found in Orders: 0
+Repeated regions in People: 0
+Order regions missing from People: set()
+
+Numeric summary:
+              Sales      Quantity      Discount        Profit
+count  10194.000000  10194.000000  10194.000000  10194.000000
+mean     228.225854      3.791838      0.155385     28.673417
+std      619.906839      2.228317      0.206249    232.465115
+min        0.444000      1.000000      0.000000  -6599.978000
+25%       17.220000      2.000000      0.000000      1.760800
+50%       53.910000      3.000000      0.200000      8.690000
+75%      209.500000      5.000000      0.200000     29.297925
+max    22638.480000     14.000000      0.800000   8399.976000
